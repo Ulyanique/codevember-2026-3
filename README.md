@@ -79,6 +79,9 @@ python3 -m http.server 8000
 # http://localhost:8000/1/
 ```
 
+Run `node tools/check-site.mjs` to check the day manifest, published-day files,
+explainers and local HTML/CSS asset references before publishing.
+
 Pushing to `main` deploys a minified, bundled copy to GitHub Pages
 (`.github/workflows/deploy.yml`, `tools/minify.mjs`, `tools/bundle.mjs`).
 
